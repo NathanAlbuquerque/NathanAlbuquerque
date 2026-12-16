@@ -1,87 +1,47 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/sULKEgDMX8LcI/giphy.gif" width="500" />
-  <h1>Nathan Albuquerque</h1>
-  <h3>Full Stack Developer | Maranhão, BR 🇧🇷</h3>
-  <p>Criando soluções web escaláveis e de alta performance.</p>
-</div>
+# Nathan Albuquerque
 
-<br />
+Desenvolvedor Full Stack e estudante de Ciência da Computação — Imperatriz, MA.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ O que eu faço</h3>
-      <br />
-      <table border="0">
-        <tr>
-          <td><strong>Backend</strong></td>
-          <td>PHP 8+, Laravel</td>
-        </tr>
-        <tr>
-          <td><strong>Frontend</strong></td>
-          <td>React, Next.js, VueJS</td>
-        </tr>
-        <tr>
-          <td><strong>Infra</strong></td>
-          <td>Docker, Linux Env</td>
-        </tr>
-      </table>
-      <br />
-      <p><em>"Comprometimento e proatividade para agregar valor ao time através de código limpo."</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Foco & Estudos</h3>
-      <p>Atualmente estou expandindo meus horizontes para microsserviços e linguagens compiladas.</p>
-      <br />
-      <ul>
-        <li>🔭 <strong>Atualmente em:</strong> Projetos com Arquitetura Hexagonal.</li>
-        <li>🌱 <strong>Aprendendo:</strong> <mark>Golang</mark> (Focando em concorrência e backend performático).</li>
-        <li>💡 <strong>Interesse:</strong> Veterinária & Tecnologia (AgroTech).</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Trabalho principalmente com aplicações web em **TypeScript / Next.js** e **PHP / Laravel**, além de desenvolver ferramentas desktop para Linux em **Python (GTK4)**, apps mobile em **Flutter** e workflows práticos com agentes de IA.
 
-<br />
+---
+
+### Projetos em destaque
+
+| Projeto | Stack | Descrição |
+| :--- | :--- | :--- |
+| [**instances-launcher**](https://github.com/NathanAlbuquerque/instances-launcher) | Python · GTK4 · Libadwaita | Launcher nativo para Linux de gerenciamento de instâncias e modpacks (Vanilla, Forge, NeoForge, Fabric, Quilt, Modrinth e CurseForge). |
+| [**agentic-layer-starter-kit**](https://github.com/NathanAlbuquerque/agentic-layer-starter-kit) | Python (stdlib) | Starter kit reutilizável de camada agêntica com guardrails determinísticos, hooks de sessão, skills e memória técnica persistente. |
+| [**boilerplate-nextjs**](https://github.com/NathanAlbuquerque/boilerplate-nextjs) | Next.js · TypeScript · Docker | Base pronta para novos projetos com Next.js, Biome, shadcn/ui e ambiente Docker. |
+| [**aurora-alarme**](https://github.com/NathanAlbuquerque/aurora-alarme) | Flutter · Dart · Kotlin | Aplicativo de alarme em Flutter com integração nativa em Kotlin para disparo confiável sobre a tela de bloqueio do Android. |
+| [**hybrid-sort-benchmark**](https://github.com/NathanAlbuquerque/hybrid-sort-benchmark) | C · Makefile | Estudo de desempenho comparando Insertion Sort, Merge Sort e algoritmo híbrido com determinação empírica do limiar `n0`. |
+| [**avl-tree**](https://github.com/NathanAlbuquerque/avl-tree) | C | Implementação de árvore AVL em C com exportação em JSON desenvolvida em Teoria dos Grafos. |
+
+---
+
+### Stack principal
+
+- **Linguagens:** Python, TypeScript, JavaScript, PHP, C, Dart
+- **Web & Mobile:** Next.js, React, Vue, Laravel, Tailwind CSS, Flutter
+- **Infra & Ferramentas:** Linux, Docker, Git, PostgreSQL, MySQL
+
+---
 
 <div align="center">
-  <h3>📊 GitHub Analytics</h3>
-  
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=nathanalbuquerque&theme=radical&hide_border=true&date_format=M%20j%20Y&mode=weekly" alt="GitHub Streak" />
-  </p>
-  
-  <img src="https://github.com/nathanalbuquerque/nathanalbuquerque/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NathanAlbuquerque/NathanAlbuquerque/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NathanAlbuquerque/NathanAlbuquerque/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/NathanAlbuquerque/NathanAlbuquerque/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <h3>🛠️ Tech Arsenal</h3>
-  
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  
-  <br />
-  
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  
-  <br />
-
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-
-  <br /><br />
-  
   <a href="https://linkedin.com/in/nathan-albuquerque">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" height="25"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:nathan.nra@outlook.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" height="25"/>
+    <img src="https://img.shields.io/badge/Email-nathan.nra%40outlook.com-24292F?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />
   </a>
 </div>
